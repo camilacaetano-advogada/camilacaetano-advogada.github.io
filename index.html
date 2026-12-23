@@ -3,818 +3,120 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Oráculo da Saúde — Tributos | Camila Arcanjo</title>
-<meta name="description" content="Consultoria jurídica especializada em tributos para saúde. Análise de ISS, INSS, PIS/COFINS, equiparação hospitalar e defesa em autuações tributárias.">
-<meta name="keywords" content="direito tributário, saúde, ISS, INSS, PIS/COFINS, tributos médico, consultoria jurídica">
-<meta property="og:title" content="Oráculo da Saúde — Tributos | Camila Arcanjo">
-<meta property="og:description" content="Consultoria jurídica especializada em tributos para saúde. Análise de ISS, INSS, PIS/COFINS, equiparação hospitalar.">
-<meta name="theme-color" content="#2A1A21">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>Camila Arcanjo | Advogada Digital — Recuperação de Conta</title>
+<meta name="description" content="Conta do Instagram, TikTok ou WhatsApp hackeada, banida ou desativada? Camila Arcanjo, advogada digital, analisa seu caso. Atendimento online, Ipatinga/MG e região.">
+<meta property="og:title" content="Camila Arcanjo | Advogada Digital">
+<meta property="og:description" content="Recuperação de conta, proteção digital e contratos para criadores de conteúdo.">
+<meta property="og:type" content="website">
+<link rel="icon" href="logo.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LegalService","name":"Camila Arcanjo - Advogada Digital","description":"Direito digital: recuperação de conta do Instagram, TikTok e WhatsApp, conta hackeada ou banida, proteção digital e contratos para criadores de conteúdo.","telephone":"+55-31-98460-9936","areaServed":["Ipatinga","Santana do Paraíso","Coronel Fabriciano","Timóteo"],"sameAs":["https://www.instagram.com/advogadadigital"]}
+</script>
 <style>
-  :root{
-    --bg-deep: #2A1A21;
-    --bg-panel: #35212A;
-    --bg-panel-2: #3E2731;
-    --gold: #C7A46E;
-    --gold-bright: #E3C793;
-    --off-white: #F3ECE1;
-    --muted: #B79A87;
-    --line: rgba(199,164,110,0.22);
-    --shadow: rgba(10,5,7,0.55);
-  }
-
-  *{ margin:0; padding:0; box-sizing:border-box; }
-
-  html{ scroll-behavior:smooth; }
-
-  body{
-    background:var(--bg-deep);
-    color:var(--off-white);
-    font-family:'Work Sans', sans-serif;
-    font-weight:300;
-    overflow-x:hidden;
-    position:relative;
-  }
-
-  body::before{
-    content:"";
-    position:fixed;
-    inset:0;
-    background:
-      radial-gradient(circle at 15% 10%, rgba(199,164,110,0.07), transparent 40%),
-      radial-gradient(circle at 85% 90%, rgba(199,164,110,0.05), transparent 45%);
-    pointer-events:none;
-    z-index:0;
-  }
-
-  .serif{ font-family:'Fraunces', serif; }
-
-  a{ color:inherit; text-decoration:none; }
-
-  .sr-only{
-    position:absolute;
-    width:1px; height:1px;
-    padding:0;
-    margin:-1px;
-    overflow:hidden;
-    clip:rect(0,0,0,0);
-    white-space:nowrap;
-    border-width:0;
-  }
-
-  /* ===== NAV ===== */
-  nav{
-    position:fixed;
-    top:0; left:0; right:0;
-    z-index:100;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    padding:22px 5%;
-    background:linear-gradient(to bottom, rgba(42,26,33,0.92), rgba(42,26,33,0));
-    backdrop-filter:blur(2px);
-  }
-
-  .brand{ display:flex; align-items:center; gap:14px; }
-
-  .monogram{
-    width:42px; height:42px;
-    border:1px solid var(--gold);
-    border-radius:50%;
-    display:flex; align-items:center; justify-content:center;
-    font-family:'Fraunces', serif;
-    font-size:15px;
-    letter-spacing:0.5px;
-    color:var(--gold-bright);
-    flex-shrink:0;
-  }
-
-  .brand-text .name{
-    font-family:'Fraunces', serif;
-    font-size:15px;
-    letter-spacing:2.5px;
-    color:var(--off-white);
-  }
-  .brand-text .role{
-    font-size:9.5px;
-    letter-spacing:2px;
-    color:var(--muted);
-    text-transform:uppercase;
-    margin-top:2px;
-  }
-
-  .nav-links{ display:flex; gap:38px; font-size:12.5px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); }
-  .nav-links a{ transition:color 0.3s; position:relative; }
-  .nav-links a:hover{ color:var(--gold-bright); }
-
-  @media(max-width:720px){ .nav-links{ display:none; } }
-
-  /* ===== HERO ===== */
-  .hero{
-    position:relative;
-    min-height:100vh;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    padding:140px 6% 100px;
-    overflow:hidden;
-  }
-
-  .hero-cardfield{
-    position:absolute;
-    inset:0;
-    z-index:1;
-    filter:blur(3px);
-    opacity:0.35;
-  }
-
-  .float-card{
-    position:absolute;
-    background:var(--bg-panel);
-    border:1px solid var(--line);
-    border-radius:6px;
-    padding:16px 20px;
-    font-size:12px;
-    color:var(--muted);
-    max-width:220px;
-    line-height:1.5;
-  }
-  .fc1{ top:12%; left:6%; transform:rotate(-4deg); }
-  .fc2{ top:22%; right:8%; transform:rotate(3deg); max-width:200px; }
-  .fc3{ bottom:16%; left:10%; transform:rotate(2deg); }
-  .fc4{ bottom:10%; right:6%; transform:rotate(-3deg); max-width:190px; }
-  .fc5{ top:60%; left:42%; transform:rotate(-2deg); display:none; }
-
-  @media(min-width:900px){ .fc5{ display:block; } }
-
-  .hero-watermark{
-    position:absolute;
-    font-family:'Fraunces', serif;
-    font-size:min(46vw, 620px);
-    font-weight:300;
-    color:var(--off-white);
-    opacity:0.035;
-    z-index:1;
-    line-height:1;
-    user-select:none;
-    pointer-events:none;
-    white-space:nowrap;
-  }
-
-  .hero-content{ position:relative; z-index:2; max-width:760px; }
-
-  .eyebrow{
-    font-size:12px;
-    letter-spacing:3px;
-    text-transform:uppercase;
-    color:var(--gold);
-    margin-bottom:22px;
-  }
-  .eyebrow span{ color:var(--muted); }
-
-  .hero h1{
-    font-family:'Fraunces', serif;
-    font-weight:500;
-    font-style:italic;
-    font-size:clamp(30px, 5vw, 52px);
-    line-height:1.22;
-    color:var(--off-white);
-    margin-bottom:22px;
-  }
-
-  .hero h1 em{ color:var(--gold-bright); font-style:italic; }
-
-  .hero p.sub{
-    font-size:15.5px;
-    color:var(--muted);
-    max-width:520px;
-    margin:0 auto 42px;
-    line-height:1.7;
-  }
-
-  .btn-gold{
-    display:inline-block;
-    padding:16px 38px;
-    border:1px solid var(--gold);
-    color:var(--gold-bright);
-    font-size:12.5px;
-    letter-spacing:2px;
-    text-transform:uppercase;
-    border-radius:2px;
-    transition:all 0.35s ease;
-    background:transparent;
-    cursor:pointer;
-  }
-  .btn-gold:hover{
-    background:var(--gold);
-    color:var(--bg-deep);
-    box-shadow:0 8px 30px -6px rgba(199,164,110,0.5);
-  }
-
-  /* ===== SECTION SHARED ===== */
-  section{ position:relative; z-index:2; padding:120px 6%; }
-
-  .section-head{ text-align:center; max-width:640px; margin:0 auto 70px; }
-  .section-head .tag{
-    font-size:11.5px; letter-spacing:2.5px; text-transform:uppercase; color:var(--gold);
-    margin-bottom:16px;
-  }
-  .section-head h2{
-    font-family:'Fraunces', serif;
-    font-weight:500;
-    font-size:clamp(26px, 3.4vw, 38px);
-    color:var(--off-white);
-    line-height:1.3;
-  }
-  .section-head p{ margin-top:16px; color:var(--muted); font-size:14.5px; line-height:1.7; }
-
-  /* ===== TESES & SERVIÇOS ===== */
-  .services-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
-    gap:22px;
-    max-width:1100px;
-    margin:0 auto;
-  }
-
-  .service-card{
-    background:var(--bg-panel);
-    border:1px solid var(--line);
-    border-radius:8px;
-    padding:32px 28px;
-    transition:transform 0.35s, border-color 0.35s, box-shadow 0.35s;
-    display:flex; flex-direction:column; gap:14px;
-  }
-  .service-card:hover{
-    transform:translateY(-5px);
-    border-color:var(--gold);
-    box-shadow:0 20px 40px -20px var(--shadow);
-  }
-  .service-card .idx{
-    font-family:'Fraunces', serif; font-style:italic; font-size:13px; color:var(--gold);
-    letter-spacing:0.5px;
-  }
-  .service-card h3{
-    font-family:'Fraunces', serif; font-weight:500; font-size:19px; color:var(--off-white);
-    line-height:1.35;
-  }
-  .service-card p{ font-size:13.5px; color:var(--muted); line-height:1.7; }
-  .service-card .link{
-    margin-top:auto; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold-bright);
-    padding-top:6px; border-top:1px solid var(--line);
-  }
-
-  /* ===== FAQ WALL ===== */
-  .filters{
-    display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin-bottom:56px;
-  }
-  .filter-pill{
-    font-size:11.5px; letter-spacing:1.2px; text-transform:uppercase;
-    padding:9px 20px; border:1px solid var(--line); border-radius:30px;
-    color:var(--muted); cursor:pointer; transition:all 0.3s;
-    background:transparent;
-  }
-  .filter-pill:hover{ border-color:var(--gold); color:var(--gold-bright); }
-  .filter-pill.active{ background:var(--gold); border-color:var(--gold); color:var(--bg-deep); }
-
-  .faq-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
-    gap:22px;
-    max-width:1100px;
-    margin:0 auto;
-  }
-
-  .faq-card{
-    background:var(--bg-panel);
-    border:1px solid var(--line);
-    border-radius:8px;
-    padding:30px 26px;
-    cursor:pointer;
-    transition:transform 0.35s, border-color 0.35s, box-shadow 0.35s;
-    display:flex; flex-direction:column; gap:20px;
-    min-height:170px;
-  }
-  .faq-card:hover{
-    transform:translateY(-5px);
-    border-color:var(--gold);
-    box-shadow:0 20px 40px -20px var(--shadow);
-  }
-  .faq-card .cat{
-    font-size:10px; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold);
-  }
-  .faq-card .mono-mini{
-    width:28px; height:28px; border:1px solid var(--gold); border-radius:50%;
-    display:flex; align-items:center; justify-content:center;
-    font-family:'Fraunces', serif; font-size:10px; color:var(--gold-bright);
-    margin-bottom:4px;
-  }
-  .faq-card .q{
-    font-family:'Fraunces', serif;
-    font-size:17px; font-style:italic;
-    color:var(--off-white);
-    line-height:1.5;
-    flex-grow:1;
-  }
-  .faq-card .open-hint{ font-size:10.5px; letter-spacing:1.5px; color:var(--muted); text-transform:uppercase; }
-
-  /* ===== MODAL ===== */
-  .modal-overlay{
-    position:fixed; inset:0; background:rgba(15,8,10,0.72);
-    display:none; align-items:center; justify-content:center;
-    z-index:1000; padding:5%;
-    backdrop-filter:blur(4px);
-  }
-  .modal-overlay.open{ display:flex; }
-  .modal{
-    background:var(--off-white);
-    color:#3A2A24;
-    max-width:600px; width:100%;
-    max-height:82vh; overflow-y:auto;
-    border-radius:8px;
-    padding:48px 44px;
-    position:relative;
-    box-shadow:0 40px 90px -30px rgba(0,0,0,0.6);
-  }
-  .modal .mono-mini{ border-color:#B08A57; color:#8A6A3F; margin-bottom:20px; }
-  .modal .cat{ color:#9C7A45; font-size:10.5px; letter-spacing:1.5px; text-transform:uppercase; margin-bottom:14px; }
-  .modal h3{ font-family:'Fraunces', serif; font-style:italic; font-size:23px; margin-bottom:22px; line-height:1.4; }
-  .modal .body-text{ font-size:14.5px; line-height:1.85; color:#4A3A33; }
-  .modal .signature{ margin-top:28px; font-family:'Fraunces', serif; font-style:italic; font-size:14px; color:#8A6A3F; }
-  .modal-close{
-    position:absolute; top:22px; right:26px;
-    font-size:22px; color:#8A6A3F; cursor:pointer; line-height:1;
-    background:none; border:none;
-  }
-
-  /* ===== LEAD CAPTURE ===== */
-  .capture-wrap{
-    max-width:720px; margin:0 auto;
-    background:
-      linear-gradient(var(--bg-panel), var(--bg-panel)) padding-box,
-      linear-gradient(135deg, rgba(199,164,110,0.5), rgba(199,164,110,0.05)) border-box;
-    border:1px solid transparent;
-    border-radius:10px;
-    padding:56px 48px;
-    position:relative;
-  }
-  .capture-wrap::before{
-    content:"";
-    position:absolute; inset:14px;
-    border:1px solid rgba(199,164,110,0.15);
-    border-radius:6px;
-    pointer-events:none;
-  }
-
-  .capture-wrap h2{
-    font-family:'Fraunces', serif; font-style:italic; font-weight:500;
-    font-size:clamp(22px,3vw,30px); text-align:center; margin-bottom:38px; line-height:1.4;
-  }
-
-  textarea#doubt{
-    width:100%; min-height:120px; resize:vertical;
-    background:rgba(0,0,0,0.15);
-    border:1px solid var(--line);
-    border-radius:6px;
-    color:var(--off-white);
-    font-family:'Work Sans', sans-serif;
-    font-size:14.5px;
-    padding:18px;
-    line-height:1.6;
-    outline:none;
-    transition:border-color 0.3s;
-  }
-  textarea#doubt:focus{ border-color:var(--gold); }
-  textarea#doubt::placeholder{ color:var(--muted); }
-
-  .lead-fields{
-    display:grid; grid-template-columns:1fr 1fr; gap:14px;
-    max-height:0; opacity:0; overflow:hidden;
-    transition:max-height 0.5s ease, opacity 0.5s ease, margin-top 0.5s ease;
-    margin-top:0;
-  }
-  .lead-fields.show{ max-height:140px; opacity:1; margin-top:16px; }
-  .lead-fields input{
-    background:rgba(243,236,225,0.94);
-    border:1px solid var(--line);
-    border-radius:6px;
-    padding:14px 16px;
-    font-family:'Work Sans', sans-serif;
-    font-size:13.5px;
-    color:#3A2A24;
-    outline:none;
-  }
-  .lead-fields input:focus{ border-color:var(--gold); }
-  @media(max-width:560px){ .lead-fields{ grid-template-columns:1fr; } }
-
-  .capture-submit{
-    display:flex; justify-content:center; margin-top:26px;
-  }
-
-  .promise{
-    text-align:center; font-size:12px; color:var(--muted);
-    margin-top:26px; line-height:1.7;
-  }
-  .promise strong{ color:var(--gold-bright); font-weight:500; }
-
-  /* ===== SPOILER LIST ===== */
-  .spoiler-section{ max-width:640px; margin:70px auto 0; }
-  .spoiler-title{
-    text-align:center; font-size:11px; letter-spacing:2px; text-transform:uppercase;
-    color:var(--muted); margin-bottom:22px;
-  }
-  .spoiler-item{
-    display:flex; gap:14px; align-items:baseline;
-    padding:14px 4px; border-bottom:1px solid var(--line);
-    font-size:13.5px; color:var(--off-white);
-  }
-  .spoiler-item .tag2{ font-size:10px; color:var(--gold); text-transform:uppercase; letter-spacing:1px; flex-shrink:0; width:180px; }
-  .spoiler-item .blurred{
-    filter:blur(5px);
-    transition:filter 0.4s;
-    color:var(--muted);
-  }
-  .spoiler-item:hover .blurred{ filter:blur(2.5px); }
-
-  /* ===== FOOTER ===== */
-  footer{
-    border-top:1px solid var(--line);
-    padding:50px 6% 40px;
-    text-align:center;
-  }
-  footer .mono-mini{ margin:0 auto 14px; width:34px; height:34px; }
-  footer .name{ font-family:'Fraunces', serif; letter-spacing:2px; font-size:14px; }
-  footer .role{ font-size:10px; letter-spacing:2px; color:var(--muted); text-transform:uppercase; margin-top:6px; }
-  footer .oab{ font-size:11px; color:var(--muted); margin-top:18px; }
-
-  /* ===== WHATSAPP FLOAT ===== */
-  .whats-float{
-    position:fixed;
-    bottom:max(28px, env(safe-area-inset-bottom));
-    right:max(28px, env(safe-area-inset-right));
-    z-index:1500;
-    width:58px; height:58px;
-    border-radius:50%;
-    background:var(--bg-panel-2);
-    border:1px solid var(--gold);
-    display:flex; align-items:center; justify-content:center;
-    box-shadow:0 14px 34px -10px var(--shadow);
-    transition:transform 0.3s, box-shadow 0.3s;
-  }
-  .whats-float::before{
-    content:"";
-    position:absolute; inset:-6px;
-    border-radius:50%;
-    border:1px solid rgba(199,164,110,0.35);
-    animation:whatsPulse 2.6s ease-out infinite;
-  }
-  .whats-float:hover{
-    transform:translateY(-3px) scale(1.05);
-    box-shadow:0 18px 40px -8px var(--shadow);
-  }
-  .whats-float svg{ width:26px; height:26px; fill:currentColor; }
-
-  .whats-tooltip{
-    position:absolute;
-    right:70px;
-    top:50%; transform:translateY(-50%);
-    background:var(--bg-panel-2);
-    border:1px solid var(--line);
-    color:var(--off-white);
-    font-size:12px;
-    letter-spacing:0.3px;
-    padding:9px 14px;
-    border-radius:6px;
-    white-space:nowrap;
-    opacity:0;
-    pointer-events:none;
-    transition:opacity 0.3s, transform 0.3s;
-  }
-  .whats-float:hover .whats-tooltip{ opacity:1; transform:translateY(-50%) translateX(-4px); }
-
-  @keyframes whatsPulse{
-    0%{ transform:scale(1); opacity:0.7; }
-    100%{ transform:scale(1.35); opacity:0; }
-  }
-
-  @media(max-width:600px){
-    .whats-float{ width:52px; height:52px; }
-    .whats-tooltip{ display:none; }
-  }
-
-  /* ===== EXIT BANNER ===== */
-  .exit-banner{
-    position:fixed; bottom:28px; left:50%; transform:translateX(-50%) translateY(20px);
-    background:var(--bg-panel-2);
-    border:1px solid var(--gold);
-    color:var(--off-white);
-    padding:18px 30px;
-    border-radius:40px;
-    font-family:'Fraunces', serif; font-style:italic; font-size:13.5px;
-    box-shadow:0 20px 50px -15px var(--shadow);
-    z-index:2000;
-    opacity:0; pointer-events:none;
-    transition:opacity 0.5s, transform 0.5s;
-    text-align:center; max-width:90vw;
-  }
-  .exit-banner.show{ opacity:1; transform:translateX(-50%) translateY(0); }
-
-  @media(prefers-reduced-motion: reduce){
-    html{ scroll-behavior:auto; }
-    *{ transition-duration:0.01ms !important; }
-  }
+:root{--bg:#0d0b12;--card:#17131f;--txt:#f5f1ea;--mut:#b8b0c4;--acc:#ff4d8d;--acc2:#a78bfa}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+.wrap{max-width:880px;margin:0 auto;padding:0 22px}
+header{padding:26px 0;display:flex;justify-content:space-between;align-items:center;font-family:Helvetica,Arial,sans-serif}
+.logo{font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+.logo span{color:var(--acc)}
+nav a{color:var(--mut);text-decoration:none;margin-left:20px;font-size:14px}
+.hero{padding:64px 0 52px;text-align:left}
+.kicker{font-family:Helvetica,Arial,sans-serif;color:var(--acc);letter-spacing:.22em;text-transform:uppercase;font-size:12px;margin-bottom:18px}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.08;font-weight:400}
+h1 em{color:var(--acc);font-style:italic}
+.sub{color:var(--mut);font-size:19px;margin:22px 0 32px;max-width:620px}
+.cta{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-weight:700;padding:16px 30px;border-radius:999px;font-size:16px}
+.cta2{display:inline-block;color:var(--txt);text-decoration:none;font-family:Helvetica,Arial,sans-serif;padding:16px 24px;border:1px solid #3a3348;border-radius:999px;margin-left:10px;font-size:16px}
+section{padding:52px 0;border-top:1px solid #241e31}
+h2{font-size:32px;font-weight:400;margin-bottom:14px}
+h2 em{color:var(--acc2);font-style:italic}
+.lead{color:var(--mut);margin-bottom:30px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid #2a2338;border-radius:18px;padding:24px}
+.card h3{font-size:20px;font-weight:400;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px}
+.steps{counter-reset:s}
+.step{display:flex;gap:18px;margin-bottom:22px}
+.step b{font-family:Helvetica,Arial,sans-serif;color:var(--acc);font-size:14px;border:1px solid var(--acc);border-radius:999px;width:34px;height:34px;display:flex;align-items:center;justify-content:center;flex:none}
+.step p{color:var(--mut)}
+.step strong{color:var(--txt)}
+.sobre{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.sobre img{width:180px;height:180px;object-fit:cover;border-radius:24px}
+.sobre div{flex:1;min-width:260px}
+.sobre p{color:var(--mut);margin-bottom:12px}
+details{background:var(--card);border:1px solid #2a2338;border-radius:14px;padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-size:18px}
+details p{color:var(--mut);margin-top:10px;font-size:15px}
+.final{text-align:center;padding:72px 0}
+footer{padding:34px 0 90px;color:var(--mut);font-family:Helvetica,Arial,sans-serif;font-size:13px;border-top:1px solid #241e31}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;font-family:Helvetica,Arial,sans-serif;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+@media(max-width:560px){nav{display:none}.cta2{margin:10px 0 0}}
 </style>
 </head>
 <body>
+<div class="wrap">
+<header>
+<div class="logo">Camila Arcanjo <span>| Advogada Digital</span></div>
+<nav><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#sobre">Sobre</a><a href="#duvidas">Dúvidas</a></nav>
+</header>
 
-<nav>
-  <div class="brand">
-    <div class="monogram">CA</div>
-    <div class="brand-text">
-      <div class="name">CAMILA ARCANJO</div>
-      <div class="role">Advocacia &amp; Consultoria Jurídica</div>
-    </div>
-  </div>
-  <div class="nav-links">
-    <a href="#hero">Início</a>
-    <a href="#teses">Teses &amp; Serviços</a>
-    <a href="#faq">Perguntas</a>
-    <a href="#enviar">Enviar Dúvida</a>
-  </div>
-</nav>
-
-<section class="hero" id="hero">
-  <div class="hero-watermark">CA</div>
-  <div class="hero-cardfield">
-    <div class="float-card fc1">Dúvida sobre ISS de clínica de imagem em regime de estimativa...</div>
-    <div class="float-card fc2">Equiparação hospitalar aplicada sem habilitação prévia — risco real?</div>
-    <div class="float-card fc3">Médico com três vínculos pagando INSS acima do teto...</div>
-    <div class="float-card fc4">PIS/COFINS monofásico sobre insumos hospitalares importados...</div>
-    <div class="float-card fc5">Sociedade uniprofissional: quando deixa de valer a pena?</div>
-  </div>
-
-  <div class="hero-content">
-    <div class="eyebrow">Oráculo da Saúde <span>— Tributos</span></div>
-    <h1>Sua operação de saúde está pagando tributos que <em>não existem?</em></h1>
-    <p class="sub">A dúvida é o primeiro passo para a eficiência. Onde o Direito Tributário e a gestão da saúde se decodificam — com rigor técnico, não com teses de prateleira.</p>
-    <a href="#faq" class="btn-gold">Explorar o Oráculo de Saúde</a>
-  </div>
-</section>
-
-<section id="teses">
-  <div class="section-head">
-    <div class="tag">Frentes de Atuação</div>
-    <h2>Teses &amp; Serviços</h2>
-    <p>Cada frente abaixo passa por análise técnica individual antes de qualquer aplicação. Nenhuma tese é indicada sem exame do caso concreto.</p>
-  </div>
-
-  <div class="services-grid">
-    <div class="service-card">
-      <div class="idx">01</div>
-      <h3>Bitributação de INSS</h3>
-      <p>Recolhimento em duplicidade por médicos com múltiplos vínculos (CLT, PJ, sociedade). Levantamento do histórico contributivo e pedido de restituição ou compensação do valor pago acima do teto.</p>
-      <div class="link">Restituição &amp; compensação</div>
-    </div>
-    <div class="service-card">
-      <div class="idx">02</div>
-      <h3>Equiparação Hospitalar</h3>
-      <p>Análise de habilitação real para redução de IRPJ/CSLL. Avaliação de estrutura, serviços prestados e documentação antes de qualquer aplicação — para evitar autuação por planejamento tributário agressivo.</p>
-      <div class="link">Diagnóstico de elegibilidade</div>
-    </div>
-    <div class="service-card">
-      <div class="idx">03</div>
-      <h3>ISS Médico</h3>
-      <p>Enquadramento entre alíquota fixa (sociedade uniprofissional) e tributação sobre faturamento. Revisão da base de cálculo cobrada por clínicas e serviços de diagnóstico por imagem.</p>
-      <div class="link">Revisão de enquadramento</div>
-    </div>
-    <div class="service-card">
-      <div class="idx">04</div>
-      <h3>Multas Tributárias</h3>
-      <p>Defesa administrativa e judicial contra autuações desproporcionais. Análise de qualificação da multa e viabilidade de redução ou anulação por vício formal ou material.</p>
-      <div class="link">Defesa de autuação</div>
-    </div>
-    <div class="service-card">
-      <div class="idx">05</div>
-      <h3>PIS/COFINS Monofásico</h3>
-      <p>Revisão de créditos e destaques indevidos em insumos farmacêuticos e materiais médico-hospitalares, cruzando NCM com a legislação vigente item a item.</p>
-      <div class="link">Revisão de créditos</div>
-    </div>
-    <div class="service-card">
-      <div class="idx">06</div>
-      <h3>Responsabilidade de Sócios</h3>
-      <p>Blindagem patrimonial e defesa em casos de redirecionamento de execução fiscal contra sócios e diretores financeiros de clínicas e hospitais.</p>
-      <div class="link">Defesa patrimonial</div>
-    </div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="section-head">
-    <div class="tag">Central de Dúvidas Recorrentes</div>
-    <h2>O Muro da Inteligência</h2>
-    <p>Perguntas reais, filtradas por natureza de risco. Cada resposta é assinada — porque tese aplicada em massa, sem exame técnico, não é estratégia: é passivo disfarçado.</p>
-  </div>
-
-  <div class="filters" id="filters">
-    <button class="filter-pill active" data-filter="todas">Todas</button>
-    <button class="filter-pill" data-filter="defesa">Direito de Defesa</button>
-    <button class="filter-pill" data-filter="risco">Risco Fiscal</button>
-    <button class="filter-pill" data-filter="inovacao">Inovação Tributária em Hospitais</button>
-  </div>
-
-  <div class="faq-grid" id="faqGrid"></div>
-</section>
-
-<section id="enviar">
-  <div class="section-head">
-    <div class="tag">O Portal do Desafio</div>
-    <h2>Nenhum caso é idêntico.<br>Qual é o seu dilema tributário não respondido?</h2>
-  </div>
-
-  <div class="capture-wrap">
-    <label for="doubt" class="sr-only">Sua dúvida tributária</label>
-    <textarea id="doubt" placeholder="Descreva sua dúvida aqui... É uma questão de PIS/COFINS, ou sobre ISS de clínica médica?"></textarea>
-
-    <div class="lead-fields" id="leadFields">
-      <input type="text" id="leadName" placeholder="Seu nome">
-      <input type="tel" id="leadWhats" placeholder="Seu WhatsApp (obrigatório)">
-    </div>
-
-    <div class="capture-submit">
-      <button class="btn-gold" id="sendBtn">Enviar minha dúvida</button>
-    </div>
-
-    <p class="promise">Tratamos suas questões com a confidencialidade de um consultório médico.<br>Sua dúvida será respondida <strong>privadamente por WhatsApp</strong> por nossa especialista em tributação de saúde.</p>
-  </div>
-
-  <div class="spoiler-section">
-    <div class="spoiler-title">Últimas questões desafiadoras processadas</div>
-    <div class="spoiler-item"><span class="tag2">CEO · Hospital · SP</span><span class="blurred">Reorganização societária para redução de base de PIS/COFINS.</span></div>
-    <div class="spoiler-item"><span class="tag2">Diretor Financeiro · Clínica de Imagem · RJ</span><span class="blurred">Responsabilidade pessoal por autuação de ISS retroativo.</span></div>
-    <div class="spoiler-item"><span class="tag2">Sócio-Médico · Hospital · MG</span><span class="blurred">Viabilidade de equiparação hospitalar após negativa da Receita.</span></div>
-  </div>
-</section>
-
-<footer>
-  <div class="monogram">CA</div>
-  <div class="name">CAMILA ARCANJO</div>
-  <div class="role">Advocacia &amp; Consultoria Jurídica — Direito Tributário</div>
-  <div class="oab">Atuação 100% remota · Ipatinga, MG</div>
-</footer>
-
-<div class="modal-overlay" id="modalOverlay" role="dialog" aria-labelledby="modalQ" aria-modal="true">
-  <div class="modal">
-    <button class="modal-close" id="modalClose" aria-label="Fechar modal">&times;</button>
-    <div class="mono-mini">CA</div>
-    <div class="cat" id="modalCat"></div>
-    <h3 id="modalQ"></h3>
-    <div class="body-text" id="modalA"></div>
-    <div class="signature">— Camila Arcanjo</div>
-  </div>
+<div class="hero">
+<p class="kicker">Direito digital · Atendimento online</p>
+<h1>Sua conta caiu.<br>Seu trabalho, <em>não precisa cair junto.</em></h1>
+<p class="sub">Conta do Instagram, TikTok ou WhatsApp hackeada, banida ou desativada? Eu analiso seu caso e te digo, com clareza, se tem caminho — sem juridiquês e sem promessa milagrosa.</p>
+<a class="cta" href="https://wa.me/5531984609936?text=Oi!%20Minha%20conta%20caiu%20e%20quero%20uma%20an%C3%A1lise%20do%20meu%20caso.">Analisar meu caso no WhatsApp</a>
+<a class="cta2" href="https://www.instagram.com/advogadadigital">@advogadadigital</a>
 </div>
 
-<a href="https://wa.me/5531984609936" target="_blank" rel="noopener" class="whats-float" aria-label="Falar no WhatsApp com Camila Arcanjo">
-  <span class="whats-tooltip">Falar comigo agora</span>
-  <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M17.6 6.32A8.86 8.86 0 0 0 12.02 3.5 8.94 8.94 0 0 0 3.1 12.42a8.9 8.9 0 0 0 1.32 4.7L3.5 21l3.98-1.04a8.9 8.9 0 0 0 4.53 1.24h.01a8.94 8.94 0 0 0 8.92-8.92 8.9 8.9 0 0 0-3.34-6.96Z" stroke="currentColor" stroke-width="0.5" stroke-linejoin="round"/>
-    <path d="M9.3 8.1c.15-.35.32-.36.5-.36.15 0 .32 0 .46.01.15.01.36-.06.56.42.2.5.7 1.7.75 1.83.06.14.1.3 0 .48-.1.19-.15.3-.29.45-.14.16-.3.35-.42.47-.14.14-.3.29-.13.58.18.3.79 1.3 1.71 2.1 1.17 1.04 2.07 1.38 2.37 1.48.15.05.26.04.36-.02.08-.05.13-.12.2-.2l.5-.73c.08-.1.14-.11.23-.06.08.04 1.3.65 1.53.77.23.11.38.17.43.27.05.13.05.75-.2 1.48-.25.72-.93 1.12-1.6 1.17-.58.05-1.26-.09-1.93-.35-.84-.32-1.6-.86-2.23-1.52-.37-.38-.68-.8-.93-1.26" stroke="currentColor" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
-  </svg>
-</a>
+<section id="servicos">
+<h2>O que eu <em>faço</em></h2>
+<p class="lead">Atuação focada em quem vive de conteúdo, vende pelas redes ou depende da conta pra trabalhar.</p>
+<div class="grid">
+<div class="card"><h3>Recuperação de conta</h3><p>Instagram, TikTok e WhatsApp hackeados, banidos ou desativados. Análise do caso, estratégia e acompanhamento do pedido.</p></div>
+<div class="card"><h3>Conta usada pra golpe</h3><p>Hacker vendendo no seu nome pros seus seguidores é urgência. Orientação imediata e medidas contra a plataforma, quando cabíveis.</p></div>
+<div class="card"><h3>Proteção digital</h3><p>Prevenção pra criadoras e negócios: segurança da conta, provas guardadas do jeito certo e plano B antes do problema.</p></div>
+<div class="card"><h3>Contratos para criadores</h3><p>Contratos de publi, UGC e agência lidos antes de assinar: exclusividade, custos, imagem e de quem é o perfil.</p></div>
+</div>
+</section>
 
-<div class="exit-banner" id="exitBanner">Dúvida resolvida? O oráculo estará aqui para você quando você precisar.</div>
+<section id="como">
+<h2>Como <em>funciona</em></h2>
+<p class="lead">Simples, direto e sem você precisar passar senha pra ninguém — nunca.</p>
+<div class="steps">
+<div class="step"><b>1</b><p><strong>Você me conta o caso.</strong> Qual plataforma, o que aconteceu, quando, e o que a plataforma respondeu.</p></div>
+<div class="step"><b>2</b><p><strong>Eu analiso.</strong> Olho as provas, o motivo da queda e quais caminhos existem no seu caso concreto.</p></div>
+<div class="step"><b>3</b><p><strong>Você decide.</strong> Te apresento o caminho, os prazos reais e as condições, com tudo em contrato. Sem garantia de resultado — porque advogado sério não promete o que depende da plataforma e da Justiça.</p></div>
+</div>
+</section>
 
-<script>
-  const faqs = [
-    {
-      cat: "risco", catLabel: "Risco Fiscal",
-      q: "Médicos com múltiplos vínculos podem estar pagando INSS em duplicidade?",
-      a: "Sim, é um dos cenários mais recorrentes na área da saúde. Quando o profissional acumula vínculos como CLT, prestação de serviço a hospitais e atuação como sócio, cada fonte paga o INSS separadamente. O problema surge quando não há compensação automática. Médicos que atingem o teto de contribuição precisam levantar todo o histórico de recolhimentos e solicitar restituição ou compensação junto à Receita Federal — é rotina de compliance negligenciada."
-    },
-    {
-      cat: "defesa", catLabel: "Direito de Defesa",
-      q: "Equiparação hospitalar: toda clínica pode aplicar essa tese?",
-      a: "Não. Essa é exatamente a tese que tenho alertado colegas a não aplicar em massa. A equiparação hospitalar para fins de tributação (como redução de alíquotas do IRPJ/CSLL) exige requisitos objetivos legalmente definidos: estrutura de internação, serviço de urgência 24h, centro cirúrgico, entre outros. Sem eles, a tese é indefensável administrativamente. Clínicas que a aplicam sem habilitação real correm risco severo de autuação com multa em dobro."
-    },
-    {
-      cat: "inovacao", catLabel: "Inovação Tributária em Hospitais",
-      q: "Clínicas de imagem pagam ISS sobre qual base?",
-      a: "A base de cálculo do ISS para clínicas de imagem costuma gerar disputa entre municípios porque envolve serviços híbridos — parte diagnóstico médico, parte uso de equipamento e insumos. Alguns municípios cobram sobre a receita bruta, outros sobre o lucro. A solução passa por análise do contrato social, da descrição técnica dos serviços e do enquadramento municipal — não existe resposta única."
-    },
-    {
-      cat: "risco", catLabel: "Risco Fiscal",
-      q: "PIS/COFINS monofásico se aplica a quais insumos hospitalares?",
-      a: "O regime monofásico atinge principalmente produtos farmacêuticos e determinados materiais médico-hospitalares listados em legislação específica (medicamentos de lista negra, implantes, etc.), concentrando a tributação na etapa de produção ou importação. Hospitais e clínicas que compram esses produtos têm direito a creditamento zero — não podem descontar. O risco está em tentar forçar crédito indevido."
-    },
-    {
-      cat: "defesa", catLabel: "Direito de Defesa",
-      q: "Sociedade uniprofissional médica: quando vale a pena?",
-      a: "A sociedade uniprofissional (SUP) pode reduzir a carga de ISS ao tributar por valor fixo em vez de sobre o faturamento, mas deixou de ser vantajosa automaticamente após diversos municípios revogarem essas alíquotas especiais. Precisa analisar: receita estimada anual, alíquota municipal para SUP vs. atividade típica, estrutura de custos. É análise caso a caso — não existe fórmula universal."
-    },
-    {
-      cat: "risco", catLabel: "Risco Fiscal",
-      q: "Diretor financeiro pode responder pessoalmente por dívida tributária da clínica?",
-      a: "Pode, em hipóteses específicas de responsabilização por infração à lei, ao contrato social ou por dissolução irregular da pessoa jurídica — não pelo simples inadimplemento do tributo. A Lei 8.949/94 e decisões jurisprudenciais preveem responsabilidade pessoal quando há má conduta. Diretores financeiros precisam blindar-se com documentação clara de segregação de responsabilidades."
-    }
-  ];
+<section id="sobre">
+<div class="sobre">
+<img src="foto.jpg" alt="Camila Arcanjo, advogada digital">
+<div>
+<h2>Prazer, <em>Camila Arcanjo</em></h2>
+<p>Sou advogada e criadora de conteúdo. Vi de perto gente perdendo conta, marca e trabalho de um dia pro outro — e formalizei o atendimento que já fazia nos bastidores.</p>
+<p>Atendimento online, com atuação em Ipatinga/MG e região. Analiso o pop e o K-pop pela minha visão de advogada digital no @advogadadigital.</p>
+</div>
+</div>
+</section>
 
-  const grid = document.getElementById('faqGrid');
-  function renderFaqs(filter){
-    grid.innerHTML = '';
-    faqs.filter(f => filter === 'todas' || f.cat === filter).forEach((f, i) => {
-      const card = document.createElement('div');
-      card.className = 'faq-card';
-      card.innerHTML = `
-        <div class="mono-mini">CA</div>
-        <div class="cat">${f.catLabel}</div>
-        <div class="q">${f.q}</div>
-        <div class="open-hint">Ler resposta →</div>
-      `;
-      card.addEventListener('click', () => openModal(f));
-      grid.appendChild(card);
-    });
-  }
-  renderFaqs('todas');
+<section id="duvidas">
+<h2>Dúvidas <em>frequentes</em></h2>
+<details><summary>Minha conta foi banida sem explicação. Tem jeito?</summary><p>Depende do caso, mas banimento sem motivação clara é justamente um ponto fraco da plataforma. A Justiça já determinou reativação quando a empresa não identificou o conteúdo nem apresentou registros. O primeiro passo é analisar suas provas.</p></details>
+<details><summary>Preciso te passar minha senha ou código?</summary><p>Nunca. Nem pra mim, nem pra ninguém. Análise e recuperação se fazem com prints, e-mails e documentos — senha e código são só seus.</p></details>
+<details><summary>Você garante que recupera?</summary><p>Não, e desconfie de quem garante. O que eu garanto é análise honesta do caso, estratégia e acompanhamento. Resultado depende da plataforma e, quando necessário, da Justiça.</p></details>
+<details><summary>Atende fora de Ipatinga?</summary><p>Sim. O atendimento é online, com atuação em Ipatinga/MG e região (Santana do Paraíso, Coronel Fabriciano e Timóteo).</p></details>
+</section>
 
-  document.querySelectorAll('.filter-pill').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.filter-pill').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      renderFaqs(btn.dataset.filter);
-    });
-  });
+<div class="final">
+<h2>Perdeu sua conta?</h2>
+<p class="lead" style="margin:0 auto 28px">Guarda os prints, não clica em link milagroso e me chama. A gente olha seu caso com calma.</p>
+<a class="cta" href="https://wa.me/5531984609936?text=Oi!%20Minha%20conta%20caiu%20e%20quero%20uma%20an%C3%A1lise%20do%20meu%20caso.">Chamar no WhatsApp</a>
+</div>
 
-  const overlay = document.getElementById('modalOverlay');
-  function openModal(f){
-    document.getElementById('modalCat').textContent = f.catLabel;
-    document.getElementById('modalQ').textContent = f.q;
-    document.getElementById('modalA').textContent = f.a;
-    overlay.classList.add('open');
-  }
-  document.getElementById('modalClose').addEventListener('click', () => overlay.classList.remove('open'));
-  overlay.addEventListener('click', (e) => { if(e.target === overlay) overlay.classList.remove('open'); });
-
-  const doubt = document.getElementById('doubt');
-  const leadFields = document.getElementById('leadFields');
-  doubt.addEventListener('input', () => {
-    if(doubt.value.trim().length > 0){ leadFields.classList.add('show'); }
-    else{ leadFields.classList.remove('show'); }
-  });
-
-  // Format and validate WhatsApp number
-  function formatWhatsApp(value){
-    let cleaned = value.replace(/\D/g, '');
-    if(cleaned.length === 0) return '';
-    if(!cleaned.startsWith('55')) cleaned = '55' + cleaned;
-    if(cleaned.length < 12 || cleaned.length > 13) return null;
-    return cleaned;
-  }
-
-  document.getElementById('sendBtn').addEventListener('click', () => {
-    const whats = document.getElementById('leadWhats');
-    const name = document.getElementById('leadName');
-
-    if(doubt.value.trim().length === 0){
-      doubt.focus();
-      return;
-    }
-
-    const whatsFormatted = formatWhatsApp(whats.value.trim());
-    if(!whatsFormatted){
-      whats.focus();
-      whats.style.borderColor = '#C0554A';
-      whats.placeholder = 'Formato inválido. Use: 31984609936 ou +5531984609936';
-      setTimeout(() => { 
-        whats.style.borderColor = ''; 
-        whats.placeholder = 'Seu WhatsApp (obrigatório)';
-      }, 2500);
-      return;
-    }
-
-    const nomeParte = name.value.trim() ? `Meu nome é ${name.value.trim()}. ` : '';
-    const mensagem = `Olá! Vim do Oráculo da Saúde. ${nomeParte}Meu WhatsApp: ${whatsFormatted}. Minha dúvida: ${doubt.value.trim()}`;
-    const link = `https://wa.me/${whatsFormatted}?text=${encodeURIComponent(mensagem)}`;
-
-    document.getElementById('sendBtn').textContent = 'Abrindo WhatsApp...';
-    window.open(link, '_blank');
-
-    setTimeout(() => { document.getElementById('sendBtn').textContent = 'Enviar minha dúvida'; }, 2600);
-  });
-
-  // Exit-intent: mouse leaves near top of viewport
-  let exitShown = false;
-  const exitBanner = document.getElementById('exitBanner');
-  document.addEventListener('mouseout', (e) => {
-    if(exitShown) return;
-    if(e.clientY < 40 && !e.relatedTarget){
-      exitShown = true;
-      exitBanner.classList.add('show');
-      setTimeout(() => exitBanner.classList.remove('show'), 5000);
-    }
-  });
-</script>
-
+<footer>Camila Arcanjo — Advocacia e Consultoria Jurídica · Direito Digital · Atendimento online · Ipatinga, MG<br>Conteúdo informativo, conforme o Código de Ética da OAB. Não constitui promessa de resultado.</footer>
+</div>
+<a class="wa" href="https://wa.me/5531984609936?text=Oi!%20Minha%20conta%20caiu%20e%20quero%20uma%20an%C3%A1lise%20do%20meu%20caso.">WhatsApp</a>
 </body>
 </html>
